@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cage Test — Psychological Situation Diagnostic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle architectural vertical bars echoing a cage / sunlit window -->
+  <div class="cage-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <main class="main-content">
+      <!-- ==================== VIEW 1: INTRO ==================== -->
+      <section class="view view-intro active" id="view-intro" aria-labelledby="intro-title">
+        <div class="cage-frame">
+          <!-- Top Hero Band: 2 cols left (central question) + 1 col right (description + button) -->
+          <header class="hero-band">
+            <div class="hero-left">
+              <h1 class="hero-title" id="intro-title">
+                Is it a <em>CAGE</em>?
+              </h1>
+            </div>
+
+            <div class="hero-right">
+              <p class="hero-lead">
+                9 quick questions across three tests to see whether you are trapped, outgrowing a room, or carrying internal stress.
+              </p>
+              <button type="button" class="btn-primary btn-start" id="btn-start-assessment">
+                Start Diagnostic
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Three Pillar Bays aligned directly beneath the Hero grid -->
+          <div class="pillars-grid">
+            <article class="pillar-bay" data-pillar="relief">
+              <div class="pillar-accent" aria-hidden="true"></div>
+              <div class="pillar-meta">
+                <span class="pillar-roman">I</span>
+                <span class="pillar-tag">RELIEF</span>
+              </div>
+              <h2 class="pillar-q">"Would I be better out of the current cage?"</h2>
+              <p class="pillar-desc">
+                Checks whether the pain is coming from inside you or from the room you're standing in.
+              </p>
+            </article>
+
+            <article class="pillar-bay" data-pillar="resistance">
+              <div class="pillar-accent" aria-hidden="true"></div>
+              <div class="pillar-meta">
+                <span class="pillar-roman">II</span>
+                <span class="pillar-tag">RESISTANCE</span>
+              </div>
+              <h2 class="pillar-q">"Is this environment actually a cage?"</h2>
+              <p class="pillar-desc">
+                Saying "no" rattles the door. If it opens, it's an uncomfortable room; if you get punished for touching the handle, it's a cage.
+              </p>
+            </article>
+
+            <article class="pillar-bay" data-pillar="reality">
+              <div class="pillar-accent" aria-hidden="true"></div>
+              <div class="pillar-meta">
+                <span class="pillar-roman">III</span>
+                <span class="pillar-tag">REALITY-CHECK</span>
+              </div>
+              <h2 class="pillar-q">"Would a third party agree it's a cage?"</h2>
+              <p class="pillar-desc">
+                Guards against the two biggest insider blind spots: normalizing a real cage, or mistaking normal life friction for one.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: ASSESSMENT ==================== -->
+      <section class="view view-assessment" id="view-assessment" aria-live="polite">
+        <div class="assessment-bar">
+          <button type="button" class="back-link" id="btn-home-assess">&larr; The Cage Test</button>
+          <div class="chapter-stepper" id="chapter-stepper"></div>
+          <span class="progress-counter" id="question-counter">1 / 9</span>
+        </div>
+
+        <div class="question-frame" id="question-card" data-pillar="relief">
+          <div class="progress-rail" role="progressbar" aria-valuemin="0" aria-valuemax="9" aria-valuenow="1" id="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="question-body">
+            <div class="question-pillar-head">
+              <span class="pillar-pill" id="banner-pillar-pill">I &middot; RELIEF</span>
+              <span class="pillar-banner-q" id="banner-pillar-question"></span>
+            </div>
+
+            <div class="question-kicker" id="question-title"></div>
+            <h2 class="question-prompt" id="question-prompt"></h2>
+
+            <!-- 3 Grouped Choice Cards (Rating + Explanation together) -->
+            <div class="choices-grid" id="choices-grid" role="radiogroup" aria-label="Select one of three options"></div>
+
+            <div class="question-footer">
+              <button type="button" class="btn-secondary" id="btn-prev">&larr; Previous</button>
+              <span class="kbd-hint">Keys <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> &middot; <kbd>Enter</kbd></span>
+              <button type="button" class="btn-primary" id="btn-next" disabled>Next &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: RESULT ==================== -->
+      <section class="view view-result" id="view-result" aria-labelledby="result-verdict">
+        <div class="result-top no-print">
+          <button type="button" class="back-link" id="btn-home-result">&larr; The Cage Test</button>
+          <span class="result-kicker">DIAGNOSTIC RESULT</span>
+        </div>
+
+        <article class="result-frame" id="result-card" data-tone="calm">
+          <div class="result-header">
+            <h1 class="result-verdict" id="result-verdict"></h1>
+            <p class="result-summary" id="result-summary"></p>
+          </div>
+
+          <div class="result-band">
+            <h2 class="section-label">YOUR THREE CHECKS</h2>
+            <div class="pillar-meters" id="pillar-meters"></div>
+          </div>
+
+          <div class="result-band result-split">
+            <div class="result-col">
+              <h2 class="section-label">BLIND SPOT TO WATCH</h2>
+              <p class="blindspot-text" id="result-blindspot"></p>
+            </div>
+            <div class="result-col">
+              <h2 class="section-label">WHAT TO DO NEXT</h2>
+              <ul class="next-steps" id="result-steps"></ul>
+            </div>
+          </div>
+
+          <div class="result-actions no-print">
+            <button type="button" class="btn-primary" id="btn-start-over">Take Again</button>
+            <button type="button" class="btn-secondary" id="btn-edit-answers">Edit Answers</button>
+            <button type="button" class="btn-ghost" id="btn-copy-summary">Copy Summary</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="app-footer">
+      <p>
+        Self-reflection tool, not a clinical diagnosis. Nothing is stored or sent anywhere. If you feel physically unsafe, prioritize safety and seek local support.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <script defer src="js/diagnostic.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
