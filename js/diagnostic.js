@@ -9,7 +9,7 @@ window.CageDiagnosticData = (function () {
       id: 'relief',
       roman: 'I',
       name: 'Relief',
-      question: 'Would I be better out of the current cage?',
+      question: 'Would I be better out of the current room?',
       color: '#3B6E6C',
       lowLabel: 'Pain follows you inside',
       highLabel: 'Pain comes from this room',

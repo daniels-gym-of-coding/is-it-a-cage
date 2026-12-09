@@ -2,7 +2,7 @@
 
 A simple, 9-question psychological self-diagnostic for difficult situations across three tests:
 
-1. **Relief** — *"Would I be better out of the current cage?"*  
+1. **Relief** — *"Would I be better out of the current room?"*  
    Checks whether the pain comes from inside you or from the room you are standing in.
 2. **Resistance** — *"Is this environment actually a cage?"*  
    Saying "no" rattles the door. If it opens, it is an uncomfortable room; if you get punished for touching the handle, it is a cage.
