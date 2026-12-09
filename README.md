@@ -1,6 +1,6 @@
-# The Cage Test
+# Is it a CAGE?
 
-A simple, 9-question psychological self-diagnostic for difficult situations across three pillars:
+A simple, 9-question psychological self-diagnostic for difficult situations across three tests:
 
 1. **Relief** — *"Would I be better out of the current cage?"*  
    Checks whether the pain comes from inside you or from the room you are standing in.
@@ -9,11 +9,6 @@ A simple, 9-question psychological self-diagnostic for difficult situations acro
 3. **Reality-Check** — *"Would a third party agree it's a cage?"*  
    Guards against the two biggest insider blind spots: normalizing a real cage, or mistaking normal life friction for one.
 
-## Running Locally
+## Live App
 
-Open `index.html` directly in your browser, or run:
-
-```bash
-cd /Users/daniel/Sandbox/Cage_Diagnostic
-python3 -m http.server 8000
-```
+Open directly in your browser: **[https://daniels-gym-of-coding.github.io/is-it-a-cage/](https://daniels-gym-of-coding.github.io/is-it-a-cage/)**
