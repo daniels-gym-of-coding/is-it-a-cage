@@ -293,11 +293,11 @@ window.CageDiagnosticData = (function () {
       summary:
         'Your frustration is real — this situation feels heavy or no longer fits — yet the door opens when you test it, and outsiders see normal life friction rather than a trap.',
       blindSpot:
-        'Calling a frustrating or outgrown room a "cage," which makes you forget how much choice you really have.',
+        'Calling a frustrating or mismatched situation a "cage," which makes you forget how much choice you really have.',
       nextSteps: [
         'Pick the top two things bothering you and ask plainly for a concrete change.',
         'Give the new terms a short test run to see if it feels lighter.',
-        'If it still drains you, leave cleanly — you do not need a villain to outgrow a room.'
+        'If it still drains you, leave cleanly — you do not need a villain to walk away from the wrong fit.'
       ]
     },
     'H-H-L': {
